@@ -1,26 +1,30 @@
-# AI Chat Agent 🤖
+# AI Venting Chatbot 🤖💙
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![AI](https://img.shields.io/badge/AI-Powered-orange?style=for-the-badge)
 
 ## 📋 Project Overview
 
-AI Chat Agent is an intelligent conversational AI system built using modern natural language processing techniques. This project demonstrates the implementation of a sophisticated chatbot capable of understanding and responding to user queries in a natural, context-aware manner.
+AI Venting Chatbot is a compassionate AI companion designed to provide a safe, judgment-free space for users to express their feelings and emotions. Built with empathy at its core, this chatbot offers supportive, understanding responses to help users process their emotions through conversation.
 
 ## ✨ Features
 
-- **Natural Language Understanding**: Processes and interprets user input using advanced NLP techniques
-- **Context-Aware Responses**: Maintains conversation context for more coherent interactions
-- **Intelligent Response Generation**: Generates relevant and contextually appropriate responses
-- **Extensible Architecture**: Easy to integrate with various AI models and APIs
-- **User-Friendly Interface**: Simple and intuitive chat interface
+- **Empathetic Listening**: Provides active, non-judgmental listening to help users express their feelings
+- **Context-Aware Support**: Maintains conversation context for meaningful, coherent interactions
+- **Emotional Validation**: Validates feelings without minimizing or dismissing user emotions
+- **Safe Space**: Creates a judgment-free environment for emotional expression
+- **Multiple AI Providers**: Supports both OpenAI and Anthropic AI models
+- **Conversation Management**: Save, clear, and manage conversation history
+- **User-Friendly CLI**: Colorful, intuitive command-line interface
+- **Privacy-Focused**: Conversations can be saved locally for personal reflection
 
 ## 🛠️ Technologies Used
 
-- **Python 3.x**: Core programming language
-- **Natural Language Processing**: NLP libraries for text processing
-- **Machine Learning**: ML frameworks for intelligent responses
-- **API Integration**: Integration with AI services
+- **Python 3.7+**: Core programming language
+- **OpenAI API**: GPT models for intelligent, empathetic responses
+- **Anthropic API**: Claude models as an alternative AI provider
+- **Colorama**: Cross-platform colored terminal output
+- **python-dotenv**: Environment variable management
 
 ## 🚀 Getting Started
 
@@ -44,35 +48,79 @@ cd ai_chat_agent
 pip install -r requirements.txt
 ```
 
-3. Configure API keys (if required):
+3. Configure your environment:
 ```bash
 cp .env.example .env
-# Edit .env with your API keys
 ```
+
+4. Edit `.env` file and add your API key:
+   - For OpenAI: Add your `OPENAI_API_KEY`
+   - For Anthropic: Add your `ANTHROPIC_API_KEY`
+   - Set `AI_PROVIDER` to either `openai` or `anthropic`
+
+### Getting API Keys
+
+**OpenAI:**
+1. Visit [OpenAI Platform](https://platform.openai.com/)
+2. Sign up or log in
+3. Go to API Keys section and create a new key
+
+**Anthropic:**
+1. Visit [Anthropic Console](https://console.anthropic.com/)
+2. Sign up or log in
+3. Go to API Keys and create a new key
 
 ### Usage
 
+Start the chatbot:
 ```bash
 python chat_agent.py
 ```
 
-Start chatting with the AI agent through the command-line interface or web interface.
+**Available Commands:**
+- `/quit` - End the conversation and exit
+- `/clear` - Clear conversation history and start fresh
+- `/save` - Save the current conversation to a file
+- `/help` - Show available commands
+
+**Example Conversation:**
+```
+You: I've been feeling really stressed lately with work...
+AI: I hear you. Work stress can be really overwhelming...
+```
 
 ## 💡 Use Cases
 
-- Customer support automation
-- Personal assistant applications
-- Educational tutoring systems
-- Interactive Q&A systems
-- Conversational interfaces for applications
+- **Emotional Support**: A safe space to vent frustrations and feelings
+- **Stress Relief**: Process daily stressors through conversation
+- **Self-Reflection**: Work through thoughts and emotions
+- **Mental Health Support**: Complement to professional therapy (not a replacement)
+- **Daily Check-ins**: Regular emotional wellness conversations
+- **Journaling Alternative**: Interactive way to process feelings
+
+**Note**: This chatbot is designed for emotional support and venting, but it is NOT a replacement for professional mental health care. If you're experiencing a crisis, please contact a mental health professional or crisis helpline.
 
 ## 🔧 Configuration
 
-Customize the agent's behavior by modifying the configuration files:
-- Model selection
-- Response parameters
-- Context window size
-- Language preferences
+Customize the chatbot's behavior by editing the `.env` file:
+
+```bash
+# Choose AI provider (openai or anthropic)
+AI_PROVIDER=openai
+
+# API Keys
+OPENAI_API_KEY=your_key_here
+ANTHROPIC_API_KEY=your_key_here
+
+# Model Selection
+OPENAI_MODEL=gpt-3.5-turbo  # or gpt-4, gpt-4-turbo-preview
+ANTHROPIC_MODEL=claude-3-sonnet-20240229  # or claude-3-opus-20240229
+
+# Chat Settings
+MAX_CONVERSATION_HISTORY=20  # Number of messages to keep in context
+TEMPERATURE=0.7  # Creativity (0.0-1.0, higher = more creative)
+MAX_TOKENS=500  # Maximum response length
+```
 
 ## 📊 Project Structure
 
